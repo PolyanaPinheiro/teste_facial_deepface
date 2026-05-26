@@ -1,0 +1,14 @@
+/* Ele cria um servidor rodando na porta 3000 e um endpoint do tipo GET na rota /mensagem: */
+const express = require('express');
+const app = express();
+const port = 3001;
+
+// Nosso endpoint local
+app.get('/mensagem', (req, res) => {
+  res.json({ mensagem: 'Olá, este é o seu endpoint local rodando em Alvorada!' });
+});
+
+// Iniciando o servidor
+app.listen(port, () => {
+  console.log(`Servidor rodando em http://localhost:${port}`);
+});
